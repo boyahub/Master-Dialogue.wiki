@@ -1,0 +1,1 @@
+[Ssrray 3.8.9.2](https://github.com/xxf098/shadowsocksr-v2ray-trojan-android/issues/252#issuecomment-816689016)
